@@ -1,5 +1,20 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## API Configuration
+
+This application uses the [AviationStack API](https://aviationstack.com) to fetch real-time flight data.
+
+### Setup
+
+1. Create a `.env.local` file in the root directory
+2. Add your AviationStack API key:
+   ```bash
+   AVIATIONSTACK_API_KEY=your_api_key_here
+   ```
+3. Get a free API key at [aviationstack.com](https://aviationstack.com)
+
+**Note**: The free plan includes 100 requests/month. The app will automatically fall back to demo data if the API is unavailable or the limit is reached.
+
 ## Getting Started
 
 First, run the development server:
